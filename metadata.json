@@ -1,0 +1,116 @@
+{
+  "best_model_name": "Random Forest",
+  "feature_cols": [
+    "Attendance_Rate",
+    "CA_Score",
+    "Exam_Score",
+    "CGPA",
+    "LMS_Logins",
+    "Assignment_Rate",
+    "Quiz_Score",
+    "Gender_enc",
+    "Department_enc",
+    "Level",
+    "Session_enc"
+  ],
+  "results": {
+    "Gradient Boosting": {
+      "Accuracy": 0.892,
+      "Precision": 0.9236,
+      "Recall": 0.95,
+      "F1_Score": 0.9366
+    },
+    "Random Forest": {
+      "Accuracy": 0.8973,
+      "Precision": 0.9126,
+      "Recall": 0.9706,
+      "F1_Score": 0.9407
+    },
+    "Decision Tree": {
+      "Accuracy": 0.8633,
+      "Precision": 0.9092,
+      "Recall": 0.9301,
+      "F1_Score": 0.9195
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.906,
+      "Precision": 0.9228,
+      "Recall": 0.969,
+      "F1_Score": 0.9454
+    },
+    "Decision Stump": {
+      "Accuracy": 0.8427,
+      "Precision": 0.9273,
+      "Recall": 0.8817,
+      "F1_Score": 0.9039
+    }
+  },
+  "cv_results": {
+    "Gradient Boosting": {
+      "mean": 0.8869,
+      "std": 0.0051
+    },
+    "Random Forest": {
+      "mean": 0.888,
+      "std": 0.0109
+    },
+    "Decision Tree": {
+      "mean": 0.8569,
+      "std": 0.0083
+    },
+    "Logistic Regression": {
+      "mean": 0.9026,
+      "std": 0.0093
+    },
+    "Decision Stump": {
+      "mean": 0.858,
+      "std": 0.0098
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Exam Score",
+      "importance": 0.2726
+    },
+    {
+      "feature": "CA Score",
+      "importance": 0.2693
+    },
+    {
+      "feature": "Attendance",
+      "importance": 0.1105
+    },
+    {
+      "feature": "CGPA",
+      "importance": 0.0778
+    },
+    {
+      "feature": "Assignment Rate",
+      "importance": 0.0707
+    },
+    {
+      "feature": "Quiz Score",
+      "importance": 0.0539
+    },
+    {
+      "feature": "LMS Logins",
+      "importance": 0.0538
+    },
+    {
+      "feature": "Department",
+      "importance": 0.0433
+    },
+    {
+      "feature": "Level",
+      "importance": 0.0218
+    },
+    {
+      "feature": "Session",
+      "importance": 0.0187
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.0075
+    }
+  ]
+}
